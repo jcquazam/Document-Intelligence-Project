@@ -1,0 +1,49 @@
+# Allowlist for `gcloud run deploy --source` and `gcloud builds submit`.
+# Everything is excluded unless named below. Keep in step with .dockerignore.
+*
+
+!.gcloudignore
+!.dockerignore
+!Dockerfile
+!requirements.txt
+!app.py
+!config.py
+!.streamlit/
+.streamlit/*
+!.streamlit/config.toml
+!agents/
+agents/*
+!agents/*.py
+!database/
+database/*
+!database/*.py
+!schemas/
+schemas/*
+!schemas/*.py
+!services/
+services/*
+!services/*.py
+
+# Approved synthetic demonstration samples (from generate_samples.py).
+!data/
+data/*
+!data/samples/
+data/samples/*
+!data/samples/bank_statement.pdf
+!data/samples/reimbursement_request.pdf
+!data/samples/scanned_reimbursement.pdf
+!data/samples/conflicting_amounts.txt
+!data/samples/reimbursement_image.png
+
+# Backstop, should a rule above ever be widened.
+.env
+.env.*
+secrets.toml
+*.pem
+*.key
+__pycache__/
+.DS_Store
+
+# User-provided real documents and local audit records.
+data/incoming/
+data/processed/

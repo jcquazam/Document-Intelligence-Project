@@ -1,0 +1,10 @@
+google-adk==2.16.1
+google-genai==3.10.0
+streamlit==1.68.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+# Pinned to 1.x: 2.x also installs pymupdf4llm, onnxruntime and networkx.
+pymupdf==1.28.2
+pytesseract==0.3.13
+Pillow==13.0.0
+pytest==9.2.0

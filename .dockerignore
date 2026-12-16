@@ -1,0 +1,32 @@
+# Allowlist: everything is excluded unless named below, so .env files, virtual
+# environments, caches, data/processed/, keys and user documents stay out.
+**
+
+!requirements.txt
+!app.py
+!config.py
+!.streamlit/config.toml
+!agents/*.py
+!database/*.py
+!schemas/*.py
+!services/*.py
+
+# Approved synthetic demonstration samples (from generate_samples.py).
+!data/samples/bank_statement.pdf
+!data/samples/reimbursement_request.pdf
+!data/samples/scanned_reimbursement.pdf
+!data/samples/conflicting_amounts.txt
+!data/samples/reimbursement_image.png
+
+# Backstop, should a rule above ever be widened.
+**/.env
+**/.env.*
+**/.streamlit/secrets.toml
+**/*.pem
+**/*.key
+**/__pycache__
+**/.DS_Store
+
+# User-provided real documents and local audit records.
+**/data/incoming
+**/data/processed

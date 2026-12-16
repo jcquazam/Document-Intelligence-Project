@@ -1,0 +1,43 @@
+# Environments and secrets
+.venv/
+.venv-backup/
+.ocr-env/
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local data
+*.db
+*.sqlite
+*.sqlite3
+data/processed/*
+!data/processed/.gitkeep
+.streamlit/secrets.toml
+
+# macOS
+.DS_Store
+
+# User-provided real documents: never commit
+data/incoming/*
+!data/incoming/.gitkeep
+
+# Logs and audit records
+*.log
+*.jsonl
+logs/
+
+# Credentials
+*.pem
+*.key
+credentials.json
+service-account*.json
+
+# Development tools
+.vscode/
+.idea/
+.claude/

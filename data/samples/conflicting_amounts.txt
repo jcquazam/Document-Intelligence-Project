@@ -1,0 +1,22 @@
+REIMBURSEMENT REQUEST
+
+Reference ID: REQ-2026-10424
+Date: 2026-12-10
+
+Requester Name: Jordan Ellis
+Email: jordan.ellis@example.com
+Phone: +1-202-555-0112
+Bank Account Number: 560019283746
+
+Expense Category: Client Entertainment
+Description: Team dinner with client
+
+Total Amount Claimed: USD 1,250.00
+
+Itemised receipts:
+  Dinner: USD 640.00
+  Beverages: USD 185.00
+  Service charge: USD 82.50
+Receipt total: USD 907.50
+
+Note: The covering email states the amount to be paid is USD 1,520.00.
